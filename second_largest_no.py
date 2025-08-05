@@ -15,7 +15,7 @@ print(s_largest)
 
 
 
-#metod2
+#optimal way
 
 nums = [55, 32, 97, -55, 45, 32, 88, 21]
 n = len(nums)
@@ -31,3 +31,4 @@ for i in range(0, n):
         s_largest = nums[i]
 
 print(s_largest)
+
